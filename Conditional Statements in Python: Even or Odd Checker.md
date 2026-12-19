@@ -24,9 +24,10 @@ else:
 
 ## Output
 
-[Output](./outputs/even_or_odd.png)
+![Output](./outputs/even_or_odd.png)
 
 ## Result
 
 Thus, the Python program to check whether a given number is even or odd using `if...else` statements was executed successfully and the output was verified.
+
 
