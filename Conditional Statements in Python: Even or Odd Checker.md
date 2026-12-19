@@ -24,7 +24,7 @@ else:
 
 ## Output
 
-![Output](./outputs/even_or_odd.png)
+[Output](./outputs/even_or_odd.png)
 
 ## Result
 
